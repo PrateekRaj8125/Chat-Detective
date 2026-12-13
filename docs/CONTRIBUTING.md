@@ -38,7 +38,7 @@ cd Chat-Detective/code
 ```
 
 >[!NOTE]
-> To use Claude AI as the parser: Goto file [`env`](code/backend/.env) and add **Your API KEY** in the `ANTHROPIC_API_KEY=` line.
+> To use Claude AI as the parser: Go to the file `code/backend/.env` and add **Your API KEY** in the `ANTHROPIC_API_KEY=` line.
 >
 > Get a key at <https://console.anthropic.com/> -> API Keys.
 >
