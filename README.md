@@ -2,6 +2,8 @@
 
 **Turn noisy class group chats into a clean list of deadlines, exams, events and announcements.**
 
+![Chat Detective Banner](docs/chat-detective-banner.png)
+
 Chat Detective reads an exported WhatsApp chat, finds the messages that matter (assignment deadlines, quizzes, events, notices), and shows them as a prioritised task list you can tick off. It ships as an **Express + SQLite backend** with a **React (TanStack Start) dashboard**, and can optionally use **Claude** for smarter extraction.
 
 > [!NOTE]
