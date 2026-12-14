@@ -4,7 +4,7 @@ Node 22.5+ · Express · SQLite · optional Claude (Anthropic API).
 
 ```bash
 npm install
-cp .env.example .env     # then (optionally) paste ANTHROPIC_API_KEY
+copy .env.example .env     # then (optionally) paste ANTHROPIC_API_KEY
 npm run seed             # optional: load a sample class chat
 npm run dev              # http://localhost:4000
 npm test
