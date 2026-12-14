@@ -183,7 +183,6 @@ Requires **Node.js 22.5 or newer** (the backend uses the built-in `node:sqlite`)
 
 ```bash
 git clone https://github.com/PrateekRaj8125/Chat-Detective.git
-cd Chat-Detective/code
 ```
 
 >[!NOTE]
@@ -196,9 +195,9 @@ cd Chat-Detective/code
 ### Backend
 
 ```bash
-cd backend
+cd Chat-Detective/code/backend
 npm install
-cp .env.example .env     # optional: add ANTHROPIC_API_KEY
+copy .env.example .env     # optional: add ANTHROPIC_API_KEY
 npm run seed             # optional: load a sample class chat
 npm run dev
 ```
@@ -210,13 +209,15 @@ Check `http://localhost:4000/api/health`.
 In a second terminal:
 
 ```bash
-cd frontend
+cd Chat-Detective/code/frontend
 npm install
-cp .env.example .env     # VITE_API_BASE_URL=http://localhost:4000
+copy .env.example .env     # VITE_API_BASE_URL=http://localhost:4000
 npm run dev
 ```
 
-Open the URL Vite prints (usually `http://localhost:5173`).
+Open the URL Vite prints (usually `http://localhost:8080`).
+>[!NOTE]
+>The URL provided is not common for every machine, so check the frontend terminal for the printed URL.
 
 > [!NOTE]
 > Remove or comment out `VITE_API_BASE_URL` to run the UI on built-in sample data without a backend.
