@@ -178,6 +178,9 @@ Items appear on the dashboard sorted by date and priority. Tick them off, filter
 
 Requires **Node.js 22.5 or newer** (the backend uses the built-in `node:sqlite`).
 
+> [!WARNING]
+> Use the Command Prompt Terminal only; in other terminals some of the commands may not work.
+
 ```bash
 git clone https://github.com/PrateekRaj8125/Chat-Detective.git
 cd Chat-Detective/code
