@@ -3,7 +3,7 @@
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const DAY_MS = 86_400_000;
 
-export const SAMPLE_CHAT_FILE_NAME = "WhatsApp Chat with CSE 3rd Year - Section B.txt";
+export const SAMPLE_CHAT_FILE_NAME = "WhatsApp-Chat.txt";
 
 export function buildSampleChat(now: Date): string {
   const day = (offset: number) => new Date(now.getTime() + offset * DAY_MS);
