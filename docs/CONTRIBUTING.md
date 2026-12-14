@@ -27,6 +27,9 @@ Click the **Fork** button on GitHub to create your own copy of the repository.
 
 ### 2. Clone Your Fork
 
+>[!Warning]
+>Use the Command Prompt Terminal only; in other terminals some of the commands may not work.
+
 ```bash
 git clone https://github.com/PrateekRaj8125/Chat-Detective.git
 ```
@@ -51,7 +54,7 @@ Requires **Node.js 22.5+**.
 ```bash
 cd backend
 npm install
-cp .env.example .env     # optional: add ANTHROPIC_API_KEY
+copy .env.example .env     # optional: add ANTHROPIC_API_KEY
 npm run seed             # optional: sample chat
 npm run dev
 ```
@@ -67,15 +70,18 @@ http://localhost:4000/api/health
 ```bash
 cd frontend
 npm install
-cp .env.example .env
+copy .env.example .env
 npm run dev
 ```
 
 Open:
 
 ```text
-http://localhost:5173
+http://localhost:8080
 ```
+
+>[!Note]
+>The URL provided is not common for every machine, so check the frontend terminal for the printed URL.
 
 ### 6. Run the Tests
 
